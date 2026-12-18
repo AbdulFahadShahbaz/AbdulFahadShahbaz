@@ -1,65 +1,74 @@
-<h1 align="center">Hi 👋, I'm Abdul Fahad</h1>
-<h3 align="center">Unity & Web Developer from Pakistan</h3>
+# Abdul Fahad Shahbaz
+
+### Unity Game Developer — Playable Prototypes, WebGL & Multiplayer
+
+**Lahore, Pakistan · Remote Worldwide**
+
+[Portfolio](https://fahadshahbaz.fun) · [LinkedIn](https://www.linkedin.com/in/abdulfahadshahbaz/) · [itch.io](https://fahadshahbaz08.itch.io/) · [Email](mailto:abdulfahadshahbaz@gmail.com)
 
 ---
 
-### 🚀 About Me
-- 🔭 I’m currently working on **personal game projects** while also working onsite at **Tecshield**
-- 🌱 I’m currently learning **Unity Multiplayer, HTML5 Game Development, Three.js, and Node.js backend development**
-- 👯 I’m looking to collaborate on **Unity games, multiplayer systems, and web-based game projects**
-- 💬 Ask me about **Unity, C#, Node.js, JavaScript, WebGL, and game networking**
-- 📫 Reach me at: **abdulfahadshahbaz@gmail.com**
-- 🌐 Portfolio: [fahadshahbaz.fun](https://fahadshahbaz.fun)
+I build **playful, shippable games** for web, Android & touch, and desktop — from a first playable prototype a client can test in the browser, to a polished release.
 
----
+My focus is simple: **make it playable early, prove the fun, then build the rest around it.**
 
-### 🧠 Experience & Work
+## Play My Work
 
-I have hands-on experience working across **game development and web integration**, including:
+| Game | What it shows | Play |
+|---|---|---|
+| **Kick Out** | Fast, readable hypercasual loop in Unity WebGL | [Play](https://fahadshahbaz08.itch.io/kick-out) |
+| **Block Blast Puzzle** | Puzzle systems, board states and level design | [Play](https://fahadshahbaz08.itch.io/block-blast-puzzle) |
+| **The Final Exit** | Atmosphere, pacing and a complete browser game loop | [Play](https://fahadshahbaz08.itch.io/the-final-exit) |
+| **Ambulance Rush** | Arcade driving feel and instant readability | [Play](https://fahadshahbaz08.itch.io/ambulance-rush) |
+| **Loop Cat** | Casual touch-friendly gameplay | [Play](https://fahadshahbaz08.itch.io/loop-cat) |
+| **Fart Raft** | Physics humour and hypercasual timing | [Play](https://fahadshahbaz08.itch.io/fart-raft) |
 
-- 🎮 **Unity Multiplayer Systems**
-  - Photon Unity Networking (PUN)
-  - Socket.IO integration with Unity
-  - Real-time multiplayer game logic and syncing
+More projects and case studies: [fahadshahbaz.fun/works](https://www.fahadshahbaz.fun/works/)
 
-- 🌐 **Web + Unity Integration**
-  - Unity WebGL builds
-  - JavaScript ↔ Unity communication using **JSLib plugins**
-  - Browser-based game communication systems
+## What I Can Build for You
 
-- 🕹️ **Game Development**
-  - Runner games
-  - Strategy-based games
-  - Prototype systems and gameplay mechanics
-  - UI/UX implementation in Unity
+- **Playable prototypes** — test a core loop fast, in the browser, before full production
+- **WebGL / HTML5 games** — Unity, Phaser, TypeScript and Three.js builds that load and play anywhere
+- **Multiplayer MVPs** — Photon PUN 2 lobbies, rooms and synchronized real-time gameplay
+- **Hypercasual & hybrid-casual games** — hook-first loops with progression and meta systems
+- **Reskins & templates** — your art and branding on a proven, configurable game loop
+- **Bug fixing & performance** — profiling-led FPS, memory and build-size improvements on existing Unity projects
+- **Gameplay systems** — progression, saving, inventory, collectibles, in-game UI and tools
 
-- 🖥️ **Backend & Networking**
-  - Node.js backend development
-  - Socket-based real-time communication systems
+Small, well-scoped projects are welcome. I work milestone by milestone, so you always have something playable to test.
 
----
+## Technical Writing
 
-### ⚡ What I’m Working On
-- Building **multiplayer Unity game systems**
-- Exploring **WebGL + Three.js interactive experiences**
-- Developing **backend systems for real-time games**
-- Improving scalability and architecture of game projects
+I document how my systems work, not just that they work:
 
----
+- [Building a fair race from DFS mazes and A* pathfinding](https://www.fahadshahbaz.fun/articles/procedural-mazes-and-a-star-pathfinding/)
+- [Synchronizing an online strategy game with Photon PUN 2](https://www.fahadshahbaz.fun/articles/synchronizing-a-multiplayer-strategy-game/)
+- [Designing reusable platformer levels with ScriptableObjects](https://www.fahadshahbaz.fun/articles/data-driven-platformer-levels-with-scriptableobjects/)
+- [Level design for block puzzles](https://www.fahadshahbaz.fun/articles/designing-block-puzzle-levels/)
+- [Shared objects in co-op games](https://www.fahadshahbaz.fun/articles/shared-objects-in-coop/)
 
-### 🤝 Collaboration Interests
-I’m open to collaborating on:
-- Unity multiplayer games
-- Web-based interactive games (HTML5 / WebGL / Three.js)
-- Real-time systems using Node.js and sockets
-- Indie game projects and prototypes
+All Dev Notes: [fahadshahbaz.fun/articles](https://www.fahadshahbaz.fun/articles/)
 
----
+## Stack
 
-### 🛠️ Tech Stack
-`Unity` • `C#` • `Photon` • `Socket.IO` • `Node.js` • `JavaScript` • `HTML5` • `Three.js` • `WebGL`
+`Unity` · `C#` · `Photon PUN 2` · `Phaser` · `TypeScript` · `Three.js` · `WebGL` · `HTML5` · `CSS3` · `Node.js` · `Socket.IO`
 
----
+**Gameplay:** core loops · progression · saving · inventory · level systems · procedural generation · A* pathfinding · touch controls · in-game UI
 
-### 📫 Contact
-📧 Email: **abdulfahadshahbaz@gmail.com**
+**Multiplayer & web:** Photon PUN 2 · Socket.IO · Unity WebGL · JavaScript ↔ Unity (JSLib) · browser builds
+
+## Start a Project
+
+Tell me:
+
+1. What you want to build
+2. Target platform — web, Android & touch, or desktop
+3. Your deadline
+
+I'll reply with a scoped plan, timeline and starting price.
+
+**Email:** abdulfahadshahbaz@gmail.com
+**Portfolio:** [fahadshahbaz.fun/contact](https://www.fahadshahbaz.fun/contact/)
+**LinkedIn:** [linkedin.com/in/abdulfahadshahbaz](https://www.linkedin.com/in/abdulfahadshahbaz/)
+
+Based in Lahore, Pakistan (PKT, UTC+5) · Remote worldwide · EU/US overlap by arrangement
